@@ -160,6 +160,8 @@ class CompanyGateway extends BaseModel
         '91be24c7b792230bced33e930ac61676' => 325, //Rotessa
         'wbhf02us6owgo7p4nfjd0ymssdshks4d' => 326, //Blockonomics
         'b67581d804dbad1743b61c57285142ad' => 327, //Powerboard
+        'r0b0k4ss4p4ym3ntdr1v3rk3y' => 328, //Robokassa
+        'cl0udp4ym3ntsdr1v3rk3y' => 329, //CloudPayments
     ];
 
     protected $touches = [];

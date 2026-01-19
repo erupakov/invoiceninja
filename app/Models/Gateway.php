@@ -109,6 +109,10 @@ class Gateway extends StaticModel
             $link = 'https://rotessa.com';
         } elseif ($this->id == 65) {
             $link = 'https://help.blockonomics.co/a/solutions/articles/33000291849';
+        } elseif ($this->id == 66) {
+            $link = 'https://robokassa.com';
+        } elseif ($this->id == 67) {
+            $link = 'https://cloudpayments.ru';
         }
 
         return $link;
@@ -248,6 +252,16 @@ class Gateway extends StaticModel
                 return [
                     GatewayType::CRYPTO => ['refund' => false, 'token_billing' => false, 'webhooks' => ['confirmed', 'paid_out', 'failed', 'fulfilled']],
                 ]; //Blockonomics
+            case 66:
+                return [
+                    GatewayType::CREDIT_CARD => ['refund' => true, 'token_billing' => true, 'webhooks' => [' ']],
+                    GatewayType::BANK_TRANSFER => ['refund' => false, 'token_billing' => false, 'webhooks' => [' ']],
+                ]; //Robokassa
+            case 67:
+                return [
+                    GatewayType::CREDIT_CARD => ['refund' => true, 'token_billing' => true, 'webhooks' => [' ']],
+                    GatewayType::BANK_TRANSFER => ['refund' => false, 'token_billing' => false, 'webhooks' => [' ']],
+                ]; //CloudPayments
             default:
                 return [];
         }

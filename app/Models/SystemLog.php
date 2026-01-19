@@ -173,6 +173,10 @@ class SystemLog extends Model
 
     public const TYPE_POWERBOARD = 327;
 
+    public const TYPE_ROBOKASSA = 328;
+
+    public const TYPE_CLOUDPAYMENTS = 329;
+
     public const TYPE_QUOTA_EXCEEDED = 400;
 
     public const TYPE_UPSTREAM_FAILURE = 401;
@@ -341,6 +345,10 @@ class SystemLog extends Model
                 return "Payfast";
             case self::TYPE_FORTE:
                 return "Forte";
+            case self::TYPE_ROBOKASSA:
+                return "Robokassa";
+            case self::TYPE_CLOUDPAYMENTS:
+                return "CloudPayments";
             default:
                 return 'undefined';
         }
